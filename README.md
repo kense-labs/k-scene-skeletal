@@ -1,6 +1,6 @@
 # k-scene-skeletal
 
-K1489 · 骨骼动画 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1489 · 骨骼动画 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 骨骼动画关键帧姿态采样器，校验严格递增关键帧时间与采样区间，定点线性插值关节旋转角。
 
@@ -11,7 +11,7 @@ K1489 · 骨骼动画 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_skeletal;`：
 
 ```sh
-k add kense-labs/k-scene-skeletal --version "^0.1.0"
+k add kense-labs/k-scene-skeletal --version "^0.1.1"
 k lock
 k audit
 ```
