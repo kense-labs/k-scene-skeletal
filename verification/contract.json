@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 骨骼动画关键帧姿态采样器，校验严格递增关键帧时间与采样区间，定点线性插值关节旋转角。",
+  "domain": "起止关键帧时间、采样时刻与关节角共 24 组姿态采样验证。",
+  "mutant": [
+    "    if req.sample_t < req.t0 || req.sample_t > req.t1 {",
+    "    if req.sample_t < req.t0 || req.sample_t > req.t1 + 100 {"
+  ]
+}
