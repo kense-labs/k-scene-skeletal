@@ -1,7 +1,7 @@
 namespace scene_skeletal;
 
 import std;
-import .internal.core;
+import .internal.scene_skeletal_core;
 
 struct PoseSpec {
     t0:       i64 = 0,
@@ -37,7 +37,7 @@ fn sample_pose(req: PoseSpec&) -> PoseSample {
     return PoseSample {
         ok:             true,
         rc:             0,
-        angle:          core::lerp_i64(req.angle0, req.angle1, rel, dt),
+        angle:          scene_skeletal_core::lerp_i64(req.angle0, req.angle1, rel, dt),
         progress_milli: (rel * 1000) / dt,
     };
 }

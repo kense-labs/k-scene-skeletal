@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_skeletal_core;
 
 import std;
 
