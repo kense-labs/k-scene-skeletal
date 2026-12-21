@@ -18,14 +18,14 @@ struct PoseSample {
     progress_milli: i64  = 0,
 }
 
-fn skeletal_diagnostic(rc: i64) -> const u8[:] {
+inline fn skeletal_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_keyframe_span"; }
     if rc == 2 { return "sample_time_out_of_range"; }
     return "unknown_error";
 }
 
-fn sample_pose(req: PoseSpec&) -> PoseSample {
+inline fn sample_pose(req: PoseSpec&) -> PoseSample {
     if req.t1 <= req.t0 {
         return PoseSample { ok: false, rc: 1, .. };
     }
